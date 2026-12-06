@@ -2,6 +2,8 @@
 
 A unified three-column ComfyUI custom node that merges **Create Bounding Boxes**, **Build JSON Prompt (Ideogram)**, **Ming Image 0.2 Design Caption Compilation**, and **Live JSON / Image Preview** into a single streamlined interactive workspace.
 
+![Ideogram-Layout-Studio Preview](assets/preview.jpg)
+
 ## Installation
 
 ### Via ComfyUI-Manager / Comfy Registry
