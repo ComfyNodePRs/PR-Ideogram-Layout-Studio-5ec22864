@@ -1,7 +1,7 @@
 [project]
 name = "ideogram-layout-studio"
 description = "Unified three-column visual layout canvas, Ideogram JSON prompt builder, and Ming Image 0.2 Design caption compiler for ComfyUI."
-version = "1.0.1"
+version = "1.0.2"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.10"
