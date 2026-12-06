@@ -20,7 +20,7 @@ git clone https://github.com/demon820308/Ideogram-Layout-Studio.git
 No extra `pip` dependencies are required beyond standard ComfyUI (`torch`, `numpy`, `Pillow`, and built-in `comfy_extras`).
 
 ### Built-in Workflow Template
-After installation and restarting ComfyUI, open **Workflow → Browse Templates → Extensions → Ideogram-Layout-Studio** to load `ming_image_02_design_layout_studio` directly.
+After installation and restarting ComfyUI, open **Workflow → Browse Templates → Extensions → Ideogram-Layout-Studio** to load `Ideogram-Layout-Studio_Ming0.2_海报改图` directly.
 
 ## Features
 
@@ -52,7 +52,7 @@ After installation and restarting ComfyUI, open **Workflow → Browse Templates 
 6. **内置中文预设与色板**：为风格类型、艺术风格、摄影参数、美学、光照、媒介内置丰富中文预设下拉框；全局/局部色板支持点 `+` 选色、点 `×` 删除。
 
 ### 内置工作流模板
-安装并重启 ComfyUI 后，在左上角 **工作流 → 浏览模板（Browse Templates）→ 扩展（Extensions）→ Ideogram-Layout-Studio** 中即可一键加载自带的 `ming_image_02_design_layout_studio` 示例工作流。
+安装并重启 ComfyUI 后，在左上角 **工作流 → 浏览模板（Browse Templates）→ 扩展（Extensions）→ Ideogram-Layout-Studio** 中即可一键加载自带的 `Ideogram-Layout-Studio_Ming0.2_海报改图` 示例工作流。
 
 ### 上游格式与兼容性说明
 本插件为独立编写的前端交互与布局编译工程插件（MIT 协议）：
