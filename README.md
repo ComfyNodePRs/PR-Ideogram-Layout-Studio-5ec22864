@@ -19,6 +19,9 @@ git clone https://github.com/demon820308/Ideogram-Layout-Studio.git
 ```
 No extra `pip` dependencies are required beyond standard ComfyUI (`torch`, `numpy`, `Pillow`, and built-in `comfy_extras`).
 
+### Built-in Workflow Template
+After installation and restarting ComfyUI, open **Workflow → Browse Templates → Extensions → Ideogram-Layout-Studio** to load `ming_image_02_design_layout_studio` directly.
+
 ## Features
 
 * **All-in-One Three-Column Studio**: Replaces `CreateBoundingBoxes` + `BuildJsonPromptIdeogram` + `Ideogram JSON to Ming Caption` subgraph + `PreviewAny` + `PreviewImage` with one clean node.
@@ -47,6 +50,9 @@ No extra `pip` dependencies are required beyond standard ComfyUI (`torch`, `nump
    * 支持空白处拖拽建框、8 向缩放、智能吸附参考线、`Alt + 点击` 切换重叠框、`Shift + 点击` 多选对齐与等距分布。
    * 内置 5 套常用**版式模板**、**复制 (`Ctrl+D`)**、**撤销 (`Ctrl+Z`)**、**方向键 `↑↓←→` 微调**（`Shift` 大步移动）、**框内文字开关**与**单框启用开关**。
 6. **内置中文预设与色板**：为风格类型、艺术风格、摄影参数、美学、光照、媒介内置丰富中文预设下拉框；全局/局部色板支持点 `+` 选色、点 `×` 删除。
+
+### 内置工作流模板
+安装并重启 ComfyUI 后，在左上角 **工作流 → 浏览模板（Browse Templates）→ 扩展（Extensions）→ Ideogram-Layout-Studio** 中即可一键加载自带的 `ming_image_02_design_layout_studio` 示例工作流。
 
 ### 上游格式与兼容性说明
 本插件为独立编写的前端交互与布局编译工程插件（MIT 协议）：
